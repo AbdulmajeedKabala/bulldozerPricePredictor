@@ -26,8 +26,8 @@ Make sure you have the following dependencies installed:
 
 ```bash
 pip install numpy pandas matplotlib scikit-learn jupyter
-
-🚀 Usage
+```
+## 🚀 Usage
 
 Clone this repository or download the notebook.
 
@@ -46,7 +46,7 @@ Train ML models (Random Forest Regressor, etc.)
 
 Evaluate performance with RMSLE
 
-🧠 Machine Learning Workflow
+## 🧠 Machine Learning Workflow
 
 Problem Definition: Predict bulldozer sale price given past auction data.
 
@@ -62,19 +62,20 @@ Improved model with hyperparameter tuning
 
 Evaluation: Use RMSLE to compare predicted vs actual prices.
 
-📈 Results
+## 📈 Results
 
 Achieved competitive RMSLE on validation set.
 
 Feature importance analysis shows which factors drive price predictions (e.g., sale year, product size, machine hours).
 
-📂 Project Structure
+## 📂 Project Structure
+```
 .
 ├── bulldozerPricePrediction.ipynb   # Main notebook
 ├── data/                            # Dataset (downloaded)
 └── README.md                        # Project documentation
-
-🔮 Future Improvements
+```
+## 🔮 Future Improvements
 
 Experiment with Gradient Boosted Trees (XGBoost, LightGBM, CatBoost).
 
@@ -82,7 +83,7 @@ Deploy the trained model as a web app (Streamlit/FastAPI).
 
 Automate preprocessing pipeline with scikit-learn’s Pipeline.
 
-📜 Acknowledgements
+## 📜 Acknowledgements
 
 Kaggle: Blue Book for Bulldozers
 
